@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Communes du Parc national des Pyrénées</title>
+  <!-- 1. Feuilles de style : MapLibre puis notre CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.2.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 2. Emplacement de la carte -->
+  <div id="carte" aria-label="Carte des communes du Parc national des Pyrénées"></div>
+
+  <!-- 3. Gestion des couches, comme dans un SIG -->
+  <aside id="panneau">
+    <h1>Parc national des Pyrénées</h1>
+    <details open>
+      <summary>Couches et légende</summary>
+      <label><input type="checkbox" data-couche="taux" checked> Part communale en cœur (%)</label>
+      <div id="legende-taux" class="legende"></div>
+      <label><input type="checkbox" data-couche="population" checked> Population municipale (2022)</label>
+      <div id="legende-population" class="legende"></div>
+      <label><input type="checkbox" data-couche="fond" checked> Fond IGN</label>
+    </details>
+    <small>Touchez une commune ou un cercle pour sa fiche.<br>
+      Sources : IGN 2026 · INSEE 2022 · DREAL 2024.</small>
+  </aside>
+
+  <!-- 4. Fiche communale, masquée avant le premier clic -->
+  <section id="fiche" hidden aria-live="polite">
+    <button id="fermer" type="button" aria-label="Fermer la fiche">×</button>
+    <h2 id="nom"></h2>
+    <p id="statut"></p>
+    <p>Population municipale : <strong id="habitants"></strong></p>
+    <p>Territoire en cœur : <strong id="pourcentage"></strong></p>
+    <small>Population de la commune entière, pas uniquement du Parc.</small>
+  </section>
+  <p id="message">Chargement…</p>
+
+  <!-- 5. Bibliothèque PMTiles, puis notre JavaScript -->
+  <script src="https://unpkg.com/pmtiles@3.2.0/dist/pmtiles.js" defer></script>
+  <script type="module" src="js/carte.js"></script>
+</body>
+</html>

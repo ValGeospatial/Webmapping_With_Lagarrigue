@@ -1,0 +1,50 @@
+{
+  "communes_sources": 1014,
+  "communes_retenues": 69,
+  "communes_avec_contact_coeur_avant_seuil": 15,
+  "communes_avec_contact_adhesion_avant_seuil": 107,
+  "petites_intersections_adhesion_exclues": 42,
+  "surface_petites_intersections_adhesion_km2": 0.004258,
+  "surface_coeur_hors_limites_communes_km2": 0.762079,
+  "communes_par_departement": {
+    "65": 51,
+    "64": 18
+  },
+  "communes_coeur": 14,
+  "communes_adhesion": 65,
+  "communes_mixtes": 10,
+  "communes_coeur_seul": 4,
+  "communes_adhesion_seule": 55,
+  "habitants_communes_retenues": 31164,
+  "population_date": [
+    "2022-01-01"
+  ],
+  "surface_coeur_source_km2": 458.064,
+  "surface_adhesion_source_km2": 1366.792,
+  "somme_intersections_coeur_km2": 457.302,
+  "somme_intersections_adhesion_km2": 1366.788,
+  "max_écart_surface_source_km2": 0.005,
+  "seuil_selection_km2": 0.001,
+  "n_geo_valides": 69,
+  "populations_manquantes": 0,
+  "codes_dupliques": 0,
+  "parts_hors_0_100": 0,
+  "max_part_coeur_pct": 60.78,
+  "communes_sous_10pct_mais_coeur": 2,
+  "communes_taux_nul": 55,
+  "communes_taux_positif": 14,
+  "bornes_quantiles_positifs_pct": [
+    14.885,
+    30.16,
+    45.265
+  ],
+  "effectifs_classes_quantiles": [
+    4,
+    3,
+    3,
+    4
+  ],
+  "nombre_tuiles": 132,
+  "taille_pmtiles_octets": 113230,
+  "racine_pmtiles_octets": 371
+}
